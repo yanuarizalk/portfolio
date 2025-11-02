@@ -1,5 +1,6 @@
 import Section from './Section';
 import profile from '../profile';
+import { motion } from 'framer-motion';
 
 const About = () => {
     return (
@@ -11,7 +12,13 @@ const About = () => {
                     style={{ backgroundImage: `url(/src/assets/yanuar.png)` }}
                 ></div>
             </div>
-            <div className="relative z-10 mx-auto w-full max-w-3xl rounded-xl p-8 md:p-12 glassmorphic-pronounced text-center">
+            <motion.div
+                className="relative z-10 mx-auto w-full max-w-3xl rounded-xl p-8 md:p-12 glassmorphic-pronounced text-center"
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.5 }}
+                transition={{ duration: 0.5 }}
+            >
                 <div className="flex flex-col gap-4">
                     <h1 className="font-display text-5xl font-black leading-tight tracking-tighter text-text-headline sm:text-6xl md:text-7xl">
                         {profile.name}
@@ -23,7 +30,7 @@ const About = () => {
                         {profile.summary}
                     </p>
                 </div>
-            </div>
+            </motion.div>
         </Section>
     );
 };

@@ -1,3 +1,5 @@
+import { motion } from 'framer-motion';
+
 type Project = {
     name: string;
     link: string | null;
@@ -16,7 +18,15 @@ const ProjectCard = ({ project }: { project: Project }) => {
     const formattedPeriod = `${period.start.toLocaleString('default', { month: 'long' })} ${period.start.getFullYear()} - ${period.end.toLocaleString('default', { month: 'long' })} ${period.end.getFullYear()}`;
 
     return (
-        <a href={link || '#'} target="_blank" rel="noopener noreferrer" className="flex flex-col gap-4 rounded-xl p-6 glassmorphic transition-transform hover:-translate-y-1">
+        <motion.a
+            href={link || '#'}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex flex-col gap-4 rounded-xl p-6 glassmorphic transition-transform hover:-translate-y-1"
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+        >
             <div
                 className={`w-full bg-center bg-no-repeat aspect-video rounded-lg ${thumbnail ? 'bg-cover' : 'bg-contain'}`}
                 style={{ backgroundImage: `url(/src/assets/${thumbnail || 'confidential.svg'})` }}
@@ -35,7 +45,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
                     </span>
                 ))}
             </div>
-        </a>
+        </motion.a>
     );
 };
 

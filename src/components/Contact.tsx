@@ -1,10 +1,17 @@
 import Section from './Section';
 import profile from '../profile';
+import { motion } from 'framer-motion';
 
 const Contact = () => {
     return (
         <Section id="contact">
-            <div className="w-full max-w-2xl text-center">
+            <motion.div
+                className="w-full max-w-2xl text-center"
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.5 }}
+                transition={{ duration: 0.5 }}
+            >
                 <h2 className="text-text-headline text-3xl font-bold font-display leading-tight tracking-tight pb-2">Let's Connect</h2>
                 <p className="text-text-body text-base mb-8">Have a project in mind or just want to say hi? Feel free to reach out.</p>
                 <form action="https://api.web3forms.com/submit" method="POST" className="flex flex-col gap-4 text-left">
@@ -76,7 +83,7 @@ const Contact = () => {
                         </a>
                     </div>
                 </div>
-            </div>
+            </motion.div>
         </Section>
     );
 };

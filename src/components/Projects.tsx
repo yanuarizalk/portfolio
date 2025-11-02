@@ -1,12 +1,18 @@
 import ProjectCard from './ProjectCard';
 import projects from '../projects';
-
 import Section from './Section';
+import { motion } from 'framer-motion';
 
 const Projects = () => {
     return (
         <Section id="projects">
-            <div className="w-full max-w-5xl">
+            <motion.div
+                className="w-full max-w-5xl"
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.2 }}
+                transition={{ duration: 0.5 }}
+            >
                 <h2 className="text-text-headline text-3xl font-bold font-display leading-tight tracking-tight px-4 pb-8 text-center">
                     Projects
                 </h2>
@@ -15,7 +21,7 @@ const Projects = () => {
                         <ProjectCard key={project.name} project={project} />
                     ))}
                 </div>
-            </div>
+            </motion.div>
         </Section>
     );
 };
