@@ -5,22 +5,38 @@ import { motion } from 'framer-motion';
 const About = () => {
     return (
         <Section id="about">
-            <div className="absolute inset-0 z-0">
+            {/* <div className="absolute inset-0 z-0">
                 <div className="absolute inset-0 bg-background-dark"></div>
                 <div
-                    className="absolute inset-0 h-full w-full bg-cover bg-center bg-no-repeat whiteboard-effect"
+                    className="absolute inset-0 h-full w-full bg-contain bg-no-repeat whiteboard-effect bg-left"
                     style={{ backgroundImage: `url(/src/assets/yanuar.png)` }}
                 ></div>
-            </div>
+                <div
+                    className="absolute inset-0 h-full w-full bg-contain bg-no-repeat whiteboard-effect scale-x-[-1]"
+                    style={{ backgroundImage: `url(/src/assets/yanuar.png)` }}
+                ></div>
+            </div> */}
             <motion.div
-                className="relative z-10 mx-auto w-full max-w-3xl rounded-xl p-8 md:p-12 glassmorphic-pronounced text-center"
+                className=""
+                initial={{ opacity: 0, y: 50 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: false, amount: 0.5 }}
+                transition={{ duration: 0.5 }}
+            >
+                <img
+                    className="h-5/6 w-full bg-contain bg-no-repeat whiteboard-effect"
+                    src={`/src/assets/yanuar.png`}
+                />
+            </motion.div>
+            <motion.div
+                className="relative z-10 w-full max-w-3xl rounded-xl p-8 md:p-12 glassmorphic-pronounced text-center"
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: false, amount: 0.5 }}
                 transition={{ duration: 0.5 }}
             >
                 <div className="flex flex-col gap-4">
-                    <h1 className="font-display text-5xl font-black leading-tight tracking-tighter text-text-headline sm:text-6xl md:text-7xl">
+                    <h1 className="font-display text-4xl font-black leading-tight tracking-tighter text-text-headline sm:text-4xl md:text-4xl">
                         {profile.name}
                     </h1>
                     <h2 className="font-display text-lg font-normal leading-normal text-text-body md:text-xl">

@@ -10,7 +10,7 @@ const Projects = () => {
                 className="w-full max-w-5xl"
                 initial={{ opacity: 0, y: 50 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: false, amount: 0.2 }}
+                viewport={{ once: false, amount: 0.1 }}
                 transition={{ duration: 0.5 }}
             >
                 <h2 className="text-text-headline text-3xl font-bold font-display leading-tight tracking-tight px-4 pb-8 text-center">
