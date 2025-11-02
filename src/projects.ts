@@ -122,12 +122,12 @@ export default [
   },
   {
     name: 'Attendance Tracking System',
-    link: null,
+    link: 'https://github.yanuarizal.net/guard_patrol',
     thumbnail: '',
     period: {
       start: new Date(2019, 10), end: new Date(2019, 11)
     },
-    description: 'Mobile application for fellow Tyfountex securities to help them automatically checkin when in department region, utilizing defined map zone',
+    description: 'Mobile application for fellow Tyfountex securities to help them automatically checkin when in department region, utilizing defined map zone of google map',
     techs: [
       'Java', 'PHP', 'Google Map API'
     ]

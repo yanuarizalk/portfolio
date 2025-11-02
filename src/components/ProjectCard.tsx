@@ -18,8 +18,8 @@ const ProjectCard = ({ project }: { project: Project }) => {
     return (
         <a href={link || '#'} target="_blank" rel="noopener noreferrer" className="flex flex-col gap-4 rounded-xl p-6 glassmorphic transition-transform hover:-translate-y-1">
             <div
-                className="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
-                style={{ backgroundImage: `url(/src/assets/${thumbnail})` }}
+                className={`w-full bg-center bg-no-repeat aspect-video rounded-lg ${thumbnail ? 'bg-cover' : 'bg-contain'}`}
+                style={{ backgroundImage: `url(/src/assets/${thumbnail || 'confidential.svg'})` }}
             ></div>
             <div className="flex flex-col gap-2">
                 <p className="text-text-body text-sm font-normal">{formattedPeriod}</p>
