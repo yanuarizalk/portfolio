@@ -24,7 +24,7 @@ const About = () => {
                 transition={{ duration: 0.5 }}
             >
                 <img
-                    className="h-5/6 w-full bg-contain bg-no-repeat whiteboard-effect"
+                    className="h-screen w-full bg-contain bg-no-repeat whiteboard-effect"
                     src={`/src/assets/yanuar.png`}
                 />
             </motion.div>
@@ -36,13 +36,13 @@ const About = () => {
                 transition={{ duration: 0.5 }}
             >
                 <div className="flex flex-col gap-4">
-                    <h1 className="font-display text-4xl font-black leading-tight tracking-tighter text-text-headline sm:text-4xl md:text-4xl">
+                    <h1 className="font-display text-4xl font-black leading-tight tracking-tighter dark:text-text-headline text-slate-700 sm:text-4xl md:text-4xl">
                         {profile.name}
                     </h1>
-                    <h2 className="font-display text-lg font-normal leading-normal text-text-body md:text-xl">
+                    <h2 className="font-display text-lg font-normal leading-normal dark:text-text-body text-slate-600 md:text-xl">
                         {profile.role}
                     </h2>
-                    <p className="text-text-body text-base font-normal leading-relaxed mt-4 max-w-xl mx-auto">
+                    <p className="dark:text-text-body text-slate-600 text-base font-normal leading-relaxed mt-4 max-w-xl mx-auto">
                         {profile.summary}
                     </p>
                 </div>

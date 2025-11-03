@@ -4,12 +4,12 @@ export default {
         "./index.html",
         "./src/**/*.{js,ts,jsx,tsx}",
     ],
-    darkMode: "class",
+    darkMode: ["class"],
     theme: {
         extend: {
             colors: {
                 "primary": "#00BFFF",
-                "background-light": "#f6f7f7",
+                "background-light": "#F8F9FA",
                 "background-dark": "#1E2632",
                 "text-headline": "#EAEAEA",
                 "text-body": "#B0B0B0",

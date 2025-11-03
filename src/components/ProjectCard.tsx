@@ -32,15 +32,15 @@ const ProjectCard = ({ project }: { project: Project }) => {
                 style={{ backgroundImage: `url(/src/assets/${thumbnail || 'confidential.svg'})` }}
             ></div>
             <div className="flex flex-col gap-2">
-                <p className="text-text-body text-sm font-normal">{formattedPeriod}</p>
-                <p className="text-text-headline text-xl font-bold leading-tight">{name}</p>
-                <p className="text-text-body text-sm font-normal leading-relaxed">
+                <p className="dark:text-text-body text-slate-400 text-sm font-normal">{formattedPeriod}</p>
+                <p className="dark:text-text-headline text-slate-600 text-xl font-bold leading-tight">{name}</p>
+                <p className="dark:text-text-body text-slate-500 text-sm font-normal leading-relaxed">
                     {description}
                 </p>
             </div>
             <div className="flex flex-wrap items-center gap-2 pt-2">
                 {techs.map((tech) => (
-                    <span key={tech} className="rounded-full bg-primary/20 px-3 py-1 text-xs font-semibold text-primary">
+                    <span key={tech} className="rounded-full dark:bg-primary/20 bg-sky-300/20 px-3 py-1 text-xs font-semibold text-primary">
                         {tech}
                     </span>
                 ))}

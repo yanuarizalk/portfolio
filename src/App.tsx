@@ -7,7 +7,7 @@ import './App.css';
 
 function App() {
   return (
-    <div className="bg-background-dark font-body text-text-body antialiased h-full">
+    <div className="font-body text-text-body antialiased h-full">
       <Navbar />
       <main className="h-full overflow-y-scroll snap-y snap-mandatory">
         <Element name="about">
