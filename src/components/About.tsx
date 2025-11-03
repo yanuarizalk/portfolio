@@ -16,8 +16,15 @@ const About = () => {
                     style={{ backgroundImage: `url(/src/assets/yanuar.png)` }}
                 ></div>
             </div> */}
+            <div className="absolute inset-0 z-0 md:hidden">
+                <div className="absolute inset-0"></div>
+                <div
+                    className="absolute inset-0 h-full w-full bg-cover bg-center bg-no-repeat whiteboard-effect"
+                    style={{ backgroundImage: `url(${new URL(`/src/assets/yanuar.png`, import.meta.url).href})` }}
+                ></div>
+            </div>
             <motion.div
-                className=""
+                className="hidden md:block"
                 initial={{ opacity: 0, x: 50 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: false, amount: 0.5 }}

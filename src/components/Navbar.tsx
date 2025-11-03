@@ -21,7 +21,7 @@ const Navbar = () => {
     };
 
     return (
-        <header className="fixed top-0 left-0 right-0 z-50 flex items-center justify-center py-4 px-6 md:px-10 glassmorphic">
+        <header className="relative md:fixed top-0 left-0 right-0 z-50 flex items-center justify-center py-4 px-6 md:px-10 glassmorphic">
             <nav className="flex w-full max-w-5xl items-center justify-between">
                 <a className="flex items-center gap-3" href="#">
                     <h2 className="dark:text-text-headline text-gray-700 text-lg font-bold font-display leading-tight tracking-[-0.015em]">{profile.name.split(" ")[0]}'s Portfolio</h2>
@@ -36,19 +36,21 @@ const Navbar = () => {
                     <button onClick={() => scrollTo('contact')} className="dark:text-text-headline text-slate-800 text-sm font-medium hover:text-primary transition-colors cursor-pointer">
                         Contact
                     </button>
+                </div>
+                <div className="flex items-center gap-4">
                     <button
                         className="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full dark:bg-white/10 bg-slate-300 text-text-headline transition-colors hover:bg-slate-200 dark:hover:bg-white/20"
                         onClick={toggleTheme}
                     >
                         <span className="material-symbols-outlined dark:text-text-headline text-slate-800 text-xl">{theme === 'dark' ? 'light_mode' : 'dark_mode'}</span>
                     </button>
+                    <button
+                        className="md:hidden flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-white/10 text-text-headline"
+                        onClick={() => setIsMenuOpen(!isMenuOpen)}
+                    >
+                        <span className="material-symbols-outlined text-2xl">{isMenuOpen ? 'close' : 'menu'}</span>
+                    </button>
                 </div>
-                <button
-                    className="md:hidden flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-white/10 text-text-headline"
-                    onClick={() => setIsMenuOpen(!isMenuOpen)}
-                >
-                    <span className="material-symbols-outlined text-2xl">{isMenuOpen ? 'close' : 'menu'}</span>
-                </button>
             </nav>
             {isMenuOpen && (
                 <div className="md:hidden absolute top-full left-0 right-0 bg-background-dark/90 backdrop-blur-md flex flex-col items-center gap-4 py-4">

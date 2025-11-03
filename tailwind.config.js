@@ -1,4 +1,6 @@
 /** @type {import('tailwindcss').Config} */
+const defaultTheme = require('tailwindcss/defaultTheme');
+
 export default {
     content: [
         "./index.html",
@@ -24,6 +26,9 @@ export default {
                 "xl": "0.75rem",
                 "full": "9999px"
             },
+        },
+        screens: {
+            ...defaultTheme.screens,
         },
     },
     plugins: [],
