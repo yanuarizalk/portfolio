@@ -9,7 +9,7 @@ export default [
     },
     description: 'Loan Origination & Management System as well as Collection Management and Asset Management System that integrated with OJK/Slik regulation to adapt with consumer behaviours',
     techs: [
-      'C# .Net Core', 'EF Core', 'Confins Core', 'Sql Server', 'nUnit', 'Docker', 'Jenkins'
+      'C# .Net Core', 'Javascript', 'Angular', 'EF Core', 'Confins Core', 'Sql Server', 'nUnit', 'Docker', 'Jenkins'
     ]
   },
   {
@@ -21,7 +21,7 @@ export default [
     },
     description: 'An ERP for TAM\'s logisitic business, contains all the necessary requirements to run TLS system',
     techs: [
-      'C# .Net Core', 'EF Core', 'Dapper', 'Sql Server', 'nUnit', 'IIS', 'Azure'
+      'C# .Net Core', 'Javascript', 'EF Core', 'Dapper', 'Sql Server', 'nUnit', 'IIS', 'Azure'
     ]
   },
   {
@@ -129,7 +129,7 @@ export default [
     },
     description: 'Mobile application for fellow Tyfountex securities to help them automatically checkin when in department region, utilizing defined map zone of google map',
     techs: [
-      'Java', 'PHP', 'Google Map API'
+      'Java', 'PHP', 'Google Map API', 'Firebase'
     ]
   },
   {

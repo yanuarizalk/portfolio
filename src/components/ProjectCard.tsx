@@ -29,7 +29,7 @@ const ProjectCard = ({ project }: { project: Project }) => {
         >
             <div
                 className={`w-full bg-center bg-no-repeat aspect-video rounded-lg ${thumbnail ? 'bg-cover' : 'bg-contain'}`}
-                style={{ backgroundImage: `url(/src/assets/${thumbnail || 'confidential.svg'})` }}
+                style={{ backgroundImage: `url(${new URL(`/src/assets/${thumbnail || 'confidential.svg'}`, import.meta.url).href})` }}
             ></div>
             <div className="flex flex-col gap-2">
                 <p className="dark:text-text-body text-slate-400 text-sm font-normal">{formattedPeriod}</p>

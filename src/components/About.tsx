@@ -25,7 +25,7 @@ const About = () => {
             >
                 <img
                     className="h-screen w-full bg-contain bg-no-repeat whiteboard-effect"
-                    src={`/src/assets/yanuar.png`}
+                    src={new URL(`/src/assets/yanuar.png`, import.meta.url).href}
                 />
             </motion.div>
             <motion.div
