@@ -1,4 +1,8 @@
 import { useState, useContext } from 'react';
+import { CloseIcon } from './icons/CloseIcon';
+import { DarkModeIcon } from './icons/DarkModeIcon';
+import { LightModeIcon } from './icons/LightModeIcon';
+import { MenuIcon } from './icons/MenuIcon';
 import { ThemeContext } from '../contexts/ThemeContext';
 import profile from '../profile';
 
@@ -42,13 +46,15 @@ const Navbar = () => {
                         className="flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full dark:bg-white/10 bg-slate-300 text-text-headline transition-colors hover:bg-slate-200 dark:hover:bg-white/20"
                         onClick={toggleTheme}
                     >
-                        <span className="material-symbols-outlined dark:text-text-headline text-slate-800 text-xl">{theme === 'dark' ? 'light_mode' : 'dark_mode'}</span>
+                        <div className="dark:text-text-headline text-slate-800">
+                            {theme === 'dark' ? <LightModeIcon /> : <DarkModeIcon />}
+                        </div>
                     </button>
                     <button
                         className="md:hidden flex h-10 w-10 cursor-pointer items-center justify-center overflow-hidden rounded-full bg-white/10 text-text-headline"
                         onClick={() => setIsMenuOpen(!isMenuOpen)}
                     >
-                        <span className="material-symbols-outlined text-2xl">{isMenuOpen ? 'close' : 'menu'}</span>
+                        {isMenuOpen ? <CloseIcon /> : <MenuIcon />}
                     </button>
                 </div>
             </nav>
